@@ -1,0 +1,8 @@
+{
+  "name": "VoidPlay",
+  "description": "An elite, high-performance gaming ecosystem with deep-space aesthetics and curated interactive modules.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
